@@ -14,9 +14,8 @@ const SectionWrapper = (
   function HOC() {
     return (
       <motion.section
-        initial="hidden"
-        whileInView="show"
-        viewport={{ once: true, amount: "some" }}
+        initial="show"
+        animate="show"
         className={`${styles.padding} relative z-0 mx-auto max-w-7xl`}
         id={idName}
       >
