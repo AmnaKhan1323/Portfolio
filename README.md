@@ -194,3 +194,4 @@ This project is open source under the [MIT License](LICENSE).
 - Code with Amna: https://codewithamna.vercel.app
 - SyncBoard: https://syncboard-ten-phi.vercel.app
 - Sentinel: https://sentinel-nine-blue-75.vercel.app
+- NexusAI: https://nexusai-seven-peach.vercel.app

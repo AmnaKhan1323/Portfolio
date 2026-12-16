@@ -169,6 +169,7 @@ const projects: TProject[] = [
     ],
     image: nexusai,
     sourceCodeLink: "https://github.com/AmnaKhan1323/nexusai",
+    liveLink: "https://nexusai-seven-peach.vercel.app",
   },
   {
     name: "Code with Amna — Interview Prep Platform",
