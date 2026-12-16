@@ -67,17 +67,18 @@ export const config: TConfig = {
     about: {
       p: "Introduction",
       h2: "Overview.",
-      content: `Software Engineer with 2+ years of experience shipping production web
+      content: `Software Engineer with 3 years of experience shipping production web
       systems serving 500+ users across 35+ countries at NCR Atleos. I deliver
       high-performance React/Next.js/TypeScript applications (40% smaller bundles,
       50% faster loads) and distributed, event-driven backend systems using Kafka,
       Redis, and WebSockets. At NCR Atleos I've built an Automated Invoice System,
       a Finance Reconciliation Dashboard, real-time monitoring dashboards, and an
       internal ERP Wiki knowledge platform covering 18+ modules. On the side, I've
-      built Sentinel (a distributed infrastructure monitoring platform), NexusAI
-      (a Retrieval-Augmented Generation document Q&A platform), and CodeRise (a
-      full-stack DSA interview-prep platform with live code execution, timed
-      contests, and an AI tutoring assistant). I'm strong in data structures,
+      built Code with Amna (a full-stack DSA interview-prep platform with live
+      code execution, timed contests, and an AI tutoring assistant), SyncBoard
+      (a real-time collaborative Kanban board), Sentinel (a distributed
+      infrastructure monitoring platform), and NexusAI (a Retrieval-Augmented
+      Generation document Q&A platform). I'm strong in data structures,
       algorithms, and system design, and care about writing clean, well-tested
       code that actually ships.`,
     },
@@ -91,7 +92,8 @@ export const config: TConfig = {
       h2: "Projects.",
       content: `Each project below is a complete full-stack application with its own
     GitHub repo, README with system design diagrams, and production-grade architecture.
-    Click the GitHub icon on any card to explore the source code.`,
+    Click the GitHub icon on any card to explore the source code, or open the
+    live demo link to try it.`,
     },
   },
 };

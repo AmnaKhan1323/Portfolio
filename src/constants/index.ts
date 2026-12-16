@@ -28,6 +28,7 @@ import {
   nexusai,
   coderise,
   sentinel,
+  syncboard,
 } from "../assets";
 
 export const navLinks: TNavLink[] = [
@@ -170,7 +171,7 @@ const projects: TProject[] = [
     sourceCodeLink: "https://github.com/AmnaKhan1323/nexusai",
   },
   {
-    name: "CodeRise — Interview Prep Platform",
+    name: "Code with Amna — Interview Prep Platform",
     description:
       "Architected a full-stack DSA interview-prep platform with 280+ curated problems across 4 languages, structured learning roadmaps, gamified progress tracking, and a full admin CMS. Built a sandboxed multi-language code execution engine (client-side JS/Python, Judge0-backed Java/C++), timed contests with live leaderboards, and an AI tutoring assistant - built solo, end-to-end.",
     tags: [
@@ -188,7 +189,30 @@ const projects: TProject[] = [
       },
     ],
     image: coderise,
-    sourceCodeLink: "https://coderise-ten-lake.vercel.app",
+    sourceCodeLink: "https://github.com/AmnaKhan1323/code-with-amna",
+    liveLink: "https://codewithamna.vercel.app",
+  },
+  {
+    name: "SyncBoard — Real-Time Kanban",
+    description:
+      "Built a real-time collaborative Kanban board with live cursors, presence, and chat. Next.js and TypeScript frontend with NextAuth, Prisma/PostgreSQL persistence, and a Socket.io server for instant board updates across users.",
+    tags: [
+      {
+        name: "next.js-typescript",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "socket.io",
+        color: "green-text-gradient",
+      },
+      {
+        name: "prisma-postgresql",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: syncboard,
+    sourceCodeLink: "https://github.com/AmnaKhan1323/syncboard",
+    liveLink: "https://syncboard-ten-phi.vercel.app",
   },
   {
     name: "Sentinel — Infrastructure Monitor",
@@ -210,6 +234,7 @@ const projects: TProject[] = [
     ],
     image: sentinel,
     sourceCodeLink: "https://github.com/AmnaKhan1323/sentinel",
+    liveLink: "https://sentinel-nine-blue-75.vercel.app",
   },
 ];
 

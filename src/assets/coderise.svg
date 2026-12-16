@@ -30,7 +30,7 @@
   <!-- Logo & Nav -->
   <rect x="16" y="10" width="32" height="28" rx="6" fill="url(#indigo)"/>
   <text x="24" y="30" font-family="Arial, sans-serif" font-weight="800" font-size="16" fill="white">C</text>
-  <text x="56" y="30" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="white">CodeRise</text>
+  <text x="56" y="30" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="white">Code with Amna</text>
 
   <text x="200" y="30" font-family="Arial, sans-serif" font-size="12" fill="#6366f1">Sheets</text>
   <rect x="192" y="42" width="42" height="2" fill="#6366f1"/>

@@ -16,6 +16,7 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
   tags,
   image,
   sourceCodeLink,
+  liveLink,
 }) => {
   return (
     <motion.div variants={fadeIn("up", "spring", index * 0.5, 0.75)}>
@@ -59,6 +60,17 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
               </p>
             ))}
           </div>
+          {liveLink && (
+            <a
+              href={liveLink}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 inline-block text-[14px] font-semibold text-white underline decoration-[#915EFF] underline-offset-4"
+              style={{ transform: "translateZ(10px)" }}
+            >
+              Live Demo ↗
+            </a>
+          )}
         </div>
       </Tilt>
     </motion.div>

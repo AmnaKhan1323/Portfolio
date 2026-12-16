@@ -12,14 +12,14 @@
 
 ## 📝 Description
 
-My personal developer portfolio — a fully responsive, interactive 3D website built with **React 18**, **Three.js**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**. Showcases my work experience at NCR Atleos, 3 production-grade full-stack projects (NexusAI, SyncBoard, Sentinel), achievements, and a working contact form via EmailJS.
+My personal developer portfolio — a fully responsive, interactive 3D website built with **React 18**, **Three.js**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**. Showcases my work experience at NCR Atleos, 4 production-grade full-stack projects (Code with Amna, SyncBoard, Sentinel, NexusAI), achievements, and a working contact form via EmailJS.
 
 ### ✨ Key Features
 
 - 🎮 Interactive 3D computer model & Earth globe (Three.js + React Three Fiber)
 - 🌊 Glassmorphism navbar with scroll-aware transparency
 - 📊 Achievements section with stats grid and parallax tilt cards
-- 💼 3 project cards with GitHub links and live demos
+- 💼 4 project cards with GitHub links and live demos
 - 📧 Working contact form (EmailJS integration)
 - 📄 Resume download button
 - 🎯 Hover tooltips on tech stack icons
@@ -188,3 +188,9 @@ The easiest way to deploy is with [Vercel](https://vercel.com):
 ## 📋 License
 
 This project is open source under the [MIT License](LICENSE).
+
+## Live Projects
+
+- Code with Amna: https://codewithamna.vercel.app
+- SyncBoard: https://syncboard-ten-phi.vercel.app
+- Sentinel: https://sentinel-nine-blue-75.vercel.app

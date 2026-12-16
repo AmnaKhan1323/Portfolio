@@ -40,6 +40,7 @@ import wemeet from "./wemeet.svg";
 import nexusai from "./nexusai.svg";
 import coderise from "./coderise.svg";
 import sentinel from "./sentinel.svg";
+import syncboard from "./syncboard.svg";
 
 export {
   logo,
@@ -81,4 +82,5 @@ export {
   nexusai,
   coderise,
   sentinel,
+  syncboard,
 };
