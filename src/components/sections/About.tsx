@@ -20,7 +20,7 @@ const ServiceCard: React.FC<IServiceCard> = ({ index, title, icon }) => (
     tiltEnable
     tiltMaxAngleX={20}
     tiltMaxAngleY={20}
-    glareColor="#915EFF"
+    glareColor="#ec5f92"
     glareMaxOpacity={0.15}
     perspective={800}
   >
@@ -37,7 +37,7 @@ const ServiceCard: React.FC<IServiceCard> = ({ index, title, icon }) => (
             style={{ transform: "translateZ(30px)" }}
           />
 
-          <h3 className="text-center text-[20px] font-bold text-white" style={{ transform: "translateZ(20px)" }}>
+          <h3 className="text-center text-[20px] font-bold text-[#4a2438]" style={{ transform: "translateZ(20px)" }}>
             {title}
           </h3>
         </div>

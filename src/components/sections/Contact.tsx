@@ -89,14 +89,14 @@ const Contact = () => {
 
             return (
               <label key={input} className="flex flex-col">
-                <span className="mb-4 font-medium text-white">{span}</span>
+                <span className="mb-4 font-medium text-[#4a2438]">{span}</span>
                 <Component
                   type={input === "email" ? "email" : "text"}
                   name={input}
                   value={form[`${input}`]}
                   onChange={handleChange}
                   placeholder={placeholder}
-                  className="bg-tertiary placeholder:text-secondary rounded-lg border-none px-6 py-4 font-medium text-white outline-none"
+                  className="bg-tertiary placeholder:text-secondary rounded-lg border-none px-6 py-4 font-medium text-[#4a2438] outline-none"
                   {...(input === "message" && { rows: 7 })}
                 />
               </label>
@@ -104,7 +104,7 @@ const Contact = () => {
           })}
           <button
             type="submit"
-            className="bg-[#915EFF] shadow-primary w-fit rounded-xl px-8 py-3 font-bold text-white shadow-md outline-none transition-all duration-300 hover:bg-[#7a4de0] hover:shadow-glow"
+            className="bg-[#ec5f92] shadow-primary w-fit rounded-xl px-8 py-3 font-bold text-white shadow-md outline-none transition-all duration-300 hover:bg-[#d6336c] hover:shadow-glow"
           >
             {loading ? "Sending..." : "Send"}
           </button>

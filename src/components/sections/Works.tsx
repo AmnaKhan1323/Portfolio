@@ -25,7 +25,7 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
         tiltEnable
         tiltMaxAngleX={20}
         tiltMaxAngleY={20}
-        glareColor="#915EFF"
+        glareColor="#ec5f92"
         glareMaxOpacity={0.15}
         perspective={800}
       >
@@ -50,7 +50,7 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
             </div>
           </div>
           <div className="mt-5" style={{ transform: "translateZ(15px)" }}>
-            <h3 className="text-[24px] font-bold text-white">{name}</h3>
+            <h3 className="text-[24px] font-bold text-[#4a2438]">{name}</h3>
             <p className="text-secondary mt-2 text-[14px]">{description}</p>
           </div>
           <div className="mt-4 flex flex-wrap gap-2" style={{ transform: "translateZ(10px)" }}>
@@ -65,7 +65,7 @@ const ProjectCard: React.FC<{ index: number } & TProject> = ({
               href={liveLink}
               target="_blank"
               rel="noreferrer"
-              className="mt-4 inline-block text-[14px] font-semibold text-white underline decoration-[#915EFF] underline-offset-4"
+              className="mt-4 inline-block text-[14px] font-semibold text-[#4a2438] underline decoration-[#ec5f92] underline-offset-4"
               style={{ transform: "translateZ(10px)" }}
             >
               Live Demo ↗

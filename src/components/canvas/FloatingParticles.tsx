@@ -6,7 +6,7 @@ import type { Points as PointsType } from "three";
 
 const FloatingParticles = ({
   count = 800,
-  color = "#915EFF",
+  color = "#ec5f92",
   size = 0.003,
 }: {
   count?: number;
@@ -44,7 +44,7 @@ const FloatingParticles = ({
 
 const FloatingParticlesCanvas = ({
   count = 800,
-  color = "#915EFF",
+  color = "#ec5f92",
   size = 0.003,
   className = "",
 }: {
