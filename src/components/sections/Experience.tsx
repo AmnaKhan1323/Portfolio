@@ -16,10 +16,10 @@ const ExperienceCard: React.FC<TExperience> = (experience) => {
   return (
     <VerticalTimelineElement
       contentStyle={{
-        background: "#fff0f4",
-        color: "#4a2438",
+        background: "#1d1836",
+        color: "#fff",
       }}
-      contentArrowStyle={{ borderRight: "7px solid  #ffe4ec" }}
+      contentArrowStyle={{ borderRight: "7px solid  #232631" }}
       date={experience.date}
       iconStyle={{ background: experience.iconBg }}
       icon={
@@ -33,12 +33,12 @@ const ExperienceCard: React.FC<TExperience> = (experience) => {
       }
     >
       <div>
-        <h3 className="text-[24px] font-bold text-[#4a2438]">{experience.title}</h3>
+        <h3 className="text-[24px] font-bold text-white">{experience.title}</h3>
         <a
           href="https://www.ncratleos.com"
           target="_blank"
           rel="noopener noreferrer"
-          className="text-secondary text-[16px] font-semibold hover:text-[#ec5f92] transition-colors duration-300"
+          className="text-secondary text-[16px] font-semibold hover:text-[#915EFF] transition-colors duration-300"
           style={{ margin: 0 }}
         >
           {experience.companyName} ↗
@@ -49,7 +49,7 @@ const ExperienceCard: React.FC<TExperience> = (experience) => {
         {experience.points.map((point, index) => (
           <li
             key={`experience-point-${index}`}
-            className="text-[#5b3040] pl-1 text-[14px] tracking-wider"
+            className="text-white-100 pl-1 text-[14px] tracking-wider"
           >
             {point}
           </li>

@@ -78,7 +78,7 @@ const Achievements = () => {
               tiltMaxAngleX={15}
               tiltMaxAngleY={15}
               glareEnable
-              glareColor="#ec5f92"
+              glareColor="#915EFF"
               glareMaxOpacity={0.1}
               perspective={800}
             >
@@ -88,7 +88,7 @@ const Achievements = () => {
               style={{ transformStyle: "preserve-3d" }}
             >
               <p className="text-[36px]" style={{ transform: "translateZ(30px)" }}>{stat.icon}</p>
-              <h3 className="mt-2 text-[32px] font-black text-[#4a2438]" style={{ transform: "translateZ(20px)" }}>
+              <h3 className="mt-2 text-[32px] font-black text-white" style={{ transform: "translateZ(20px)" }}>
                 {stat.value}
               </h3>
               <p className="text-secondary mt-1 text-[14px]" style={{ transform: "translateZ(10px)" }}>{stat.label}</p>
@@ -112,7 +112,7 @@ const Achievements = () => {
               tiltMaxAngleX={10}
               tiltMaxAngleY={10}
               glareEnable
-              glareColor="#ec5f92"
+              glareColor="#915EFF"
               glareMaxOpacity={0.08}
               perspective={1000}
             >
@@ -124,10 +124,10 @@ const Achievements = () => {
               <span className="text-[32px]" style={{ transform: "translateZ(25px)" }}>{achievement.icon}</span>
               <div className="flex-1" style={{ transform: "translateZ(15px)" }}>
                 <div className="flex items-center justify-between">
-                  <h4 className="text-[18px] font-bold text-[#4a2438]">
+                  <h4 className="text-[18px] font-bold text-white">
                     {achievement.title}
                   </h4>
-                  <span className="text-[#ec5f92] text-[12px] ml-2 shrink-0">↗</span>
+                  <span className="text-[#915EFF] text-[12px] ml-2 shrink-0">↗</span>
                 </div>
                 <p className="text-secondary mt-1 text-[14px] leading-[22px]">
                   {achievement.description}

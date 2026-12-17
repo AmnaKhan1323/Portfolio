@@ -64,8 +64,8 @@ const Navbar = () => {
           }}
         >
           <img src={logo} alt="logo" className="h-9 w-9 object-contain" />
-          <p className="flex cursor-pointer text-[18px] font-bold text-[#4a2438] ">
-            Amna <span className="text-[#ec5f92] ml-1">Khan</span>
+          <p className="flex cursor-pointer text-[18px] font-bold text-white ">
+            Amna <span className="text-[#915EFF] ml-1">Khan</span>
           </p>
         </Link>
 
@@ -74,8 +74,8 @@ const Navbar = () => {
             <li
               key={nav.id}
               className={`${
-                active === nav.id ? "text-[#4a2438]" : "text-secondary"
-              } cursor-pointer text-[18px] font-medium transition-colors duration-300 hover:text-[#4a2438]`}
+                active === nav.id ? "text-white" : "text-secondary"
+              } cursor-pointer text-[18px] font-medium transition-colors duration-300 hover:text-white`}
             >
               <a href={`#${nav.id}`}>{nav.title}</a>
             </li>
@@ -85,7 +85,7 @@ const Navbar = () => {
               href="https://drive.google.com/file/d/14sVRvaANmYIOSxOwj7GXlyNPXw6td10u/view?usp=drivesdk"
               target="_blank"
               rel="noopener noreferrer"
-              className="cursor-pointer rounded-full border border-[#ec5f92] px-5 py-2 text-[14px] font-semibold text-[#4a2438] transition-all duration-300 hover:bg-[#ec5f92]/10"
+              className="cursor-pointer rounded-full border border-[#915EFF] px-5 py-2 text-[14px] font-semibold text-white transition-all duration-300 hover:bg-[#915EFF]/10"
             >
               Resume ↓
             </a>
@@ -95,7 +95,7 @@ const Navbar = () => {
               href="https://github.com/AmnaKhan1323"
               target="_blank"
               rel="noopener noreferrer"
-              className="cursor-pointer rounded-full bg-[#ec5f92] px-5 py-2 text-[14px] font-semibold text-white transition-all duration-300 hover:bg-[#d6336c] hover:shadow-lg hover:shadow-[#ec5f92]/20"
+              className="cursor-pointer rounded-full bg-[#915EFF] px-5 py-2 text-[14px] font-semibold text-white transition-all duration-300 hover:bg-[#7a4de0] hover:shadow-lg hover:shadow-[#915EFF]/20"
             >
               GitHub ↗
             </a>
@@ -120,7 +120,7 @@ const Navbar = () => {
                 <li
                   key={nav.id}
                   className={`font-poppins cursor-pointer text-[16px] font-medium ${
-                    active === nav.id ? "text-[#4a2438]" : "text-secondary"
+                    active === nav.id ? "text-white" : "text-secondary"
                   }`}
                   onClick={() => {
                     setToggle(!toggle);
@@ -134,7 +134,7 @@ const Navbar = () => {
                   href="https://drive.google.com/file/d/14sVRvaANmYIOSxOwj7GXlyNPXw6td10u/view?usp=drivesdk"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-poppins cursor-pointer text-[16px] font-medium text-[#4a2438]"
+                  className="font-poppins cursor-pointer text-[16px] font-medium text-white"
                 >
                   Resume ↓
                 </a>
@@ -144,7 +144,7 @@ const Navbar = () => {
                   href="https://github.com/AmnaKhan1323"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-poppins cursor-pointer text-[16px] font-medium text-[#ec5f92]"
+                  className="font-poppins cursor-pointer text-[16px] font-medium text-[#915EFF]"
                 >
                   GitHub ↗
                 </a>
