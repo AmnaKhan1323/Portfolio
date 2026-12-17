@@ -104,9 +104,6 @@ const CreatorOrbit = () => {
         />
       ))}
 
-      <h2 className="text-center text-3xl font-black text-white sm:text-4xl">
-        Hi, I&apos;m <span className="text-[#915eff]">Amna Khan</span>
-      </h2>
       <p className="mt-2 text-center text-sm text-secondary sm:text-base">
         Creator, Code with Amna · Full-Stack Software Engineer
       </p>
