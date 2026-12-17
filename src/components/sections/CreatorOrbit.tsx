@@ -63,7 +63,7 @@ const CreatorOrbit = () => {
             window.setTimeout(() => {
               setShown(i + 1);
               popSound();
-            }, 500 + i * 750);
+            }, 350 + i * 650);
           });
         }
       },
