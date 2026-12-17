@@ -14,6 +14,7 @@ import Works from "./sections/Works";
 import Feedbacks from "./sections/Feedbacks";
 import Contact from "./sections/Contact";
 import Achievements from "./sections/Achievements";
+import CreatorOrbit from "./sections/CreatorOrbit";
 import CanvasLoader from "./layout/Loader";
 import Footer from "./layout/Footer";
 
@@ -27,6 +28,7 @@ export {
   Feedbacks,
   Contact,
   Achievements,
+  CreatorOrbit,
   CanvasLoader,
   EarthCanvas,
   BallCanvas,

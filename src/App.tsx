@@ -9,6 +9,7 @@ import {
   Tech,
   Works,
   Achievements,
+  CreatorOrbit,
   StarsCanvas,
   Footer,
 } from "./components";
@@ -29,6 +30,7 @@ const App = () => {
           <Navbar />
           <Hero />
         </div>
+        <CreatorOrbit />
         <About />
         <div className="relative">
           <div className="css-particles" />
