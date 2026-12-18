@@ -75,14 +75,14 @@ const Navbar = () => {
               key={nav.id}
               className={`${
                 active === nav.id ? "text-white" : "text-secondary"
-              } cursor-pointer text-[18px] font-medium transition-colors duration-300 hover:text-white`}
+              } nav-link cursor-pointer text-[16px] font-medium transition-colors duration-300 hover:text-white ${active === nav.id ? "nav-link-active" : ""}`}
             >
               <a href={`#${nav.id}`}>{nav.title}</a>
             </li>
           ))}
           <li>
             <a
-              href="https://drive.google.com/file/d/14sVRvaANmYIOSxOwj7GXlyNPXw6td10u/view?usp=drivesdk"
+              href="https://drive.google.com/file/d/1T2sx8rV-JDPwUPwfZVGeqxLEk1Irbr_K/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="cursor-pointer rounded-full border border-[#915EFF] px-5 py-2 text-[14px] font-semibold text-white transition-all duration-300 hover:bg-[#915EFF]/10"
@@ -131,7 +131,7 @@ const Navbar = () => {
               ))}
               <li>
                 <a
-                  href="https://drive.google.com/file/d/14sVRvaANmYIOSxOwj7GXlyNPXw6td10u/view?usp=drivesdk"
+                  href="https://drive.google.com/file/d/1T2sx8rV-JDPwUPwfZVGeqxLEk1Irbr_K/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-poppins cursor-pointer text-[16px] font-medium text-white"

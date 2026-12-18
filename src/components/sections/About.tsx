@@ -7,43 +7,42 @@ import { SectionWrapper } from "../../hoc";
 import { fadeIn } from "../../utils/motion";
 import { config } from "../../constants/config";
 import { Header } from "../atoms/Header";
+import { TopicAnimation, type TopicKind } from "../TopicAnimation";
+import { Reveal } from "../Reveal";
 
 interface IServiceCard {
   index: number;
   title: string;
-  icon: string;
+  kind?: string;
+  description?: string;
 }
 
-const ServiceCard: React.FC<IServiceCard> = ({ index, title, icon }) => (
-  <Tilt
-    glareEnable
-    tiltEnable
-    tiltMaxAngleX={20}
-    tiltMaxAngleY={20}
-    glareColor="#915EFF"
-    glareMaxOpacity={0.15}
-    perspective={800}
-  >
-    <div className="max-w-[250px] w-full xs:w-[250px]">
-      <motion.div
-        variants={fadeIn("right", "spring", index * 0.5, 0.75)}
-        className="gradient-border shadow-card w-full rounded-[20px]"
-      >
-        <div className="bg-tertiary flex min-h-[280px] flex-col items-center justify-evenly rounded-[20px] px-12 py-5" style={{ transformStyle: "preserve-3d" }}>
-          <img
-            src={icon}
-            alt="web-development"
-            className="h-16 w-16 object-contain"
-            style={{ transform: "translateZ(30px)" }}
-          />
-
-          <h3 className="text-center text-[20px] font-bold text-white" style={{ transform: "translateZ(20px)" }}>
-            {title}
-          </h3>
+const ServiceCard: React.FC<IServiceCard> = ({ index, title, kind, description }) => (
+  <Reveal delay={index * 120} className="w-full xs:w-[260px]">
+    <Tilt
+      glareEnable
+      tiltEnable
+      tiltMaxAngleX={9}
+      tiltMaxAngleY={9}
+      glareColor="#915EFF"
+      glareMaxOpacity={0.08}
+      perspective={900}
+      scale={1.02}
+      transitionSpeed={1400}
+    >
+      <div className="premium-card w-full rounded-[20px]" style={{ transformStyle: "preserve-3d" }}>
+        <div className="topic-panel px-4 pt-4" style={{ transform: "translateZ(24px)" }}>
+          <TopicAnimation kind={(kind ?? "webdev") as TopicKind} className="h-[104px]" />
         </div>
-      </motion.div>
-    </div>
-  </Tilt>
+        <div className="px-6 py-6" style={{ transform: "translateZ(16px)" }}>
+          <h3 className="text-[19px] font-semibold leading-snug text-white">{title}</h3>
+          {description && (
+            <p className="mt-2.5 text-[14px] leading-[23px] text-secondary">{description}</p>
+          )}
+        </div>
+      </div>
+    </Tilt>
+  </Reveal>
 );
 
 const About = () => {
@@ -53,12 +52,12 @@ const About = () => {
 
       <motion.p
         variants={fadeIn("", "", 0.1, 1)}
-        className="text-secondary mt-4 max-w-3xl text-[17px] leading-[30px]"
+        className="mt-6 max-w-3xl text-[16px] leading-[29px] text-secondary sm:text-[17px] sm:leading-[30px]"
       >
         {config.sections.about.content}
       </motion.p>
 
-      <div className="mt-20 flex flex-wrap gap-10 max-sm:justify-center">
+      <div className="mt-14 flex flex-wrap gap-7 max-sm:justify-center sm:mt-16 sm:gap-8">
         {services.map((service, index) => (
           <ServiceCard key={service.title} index={index} {...service} />
         ))}

@@ -72,7 +72,7 @@ const Contact = () => {
     >
       <motion.div
         variants={slideIn("left", "tween", 0.2, 1)}
-        className="bg-black-100 flex-[0.75] rounded-2xl p-8"
+        className="bg-black-100 flex-[0.75] rounded-2xl border border-[#915EFF]/10 p-7 sm:p-9"
       >
         <Header useMotion={false} {...config.contact} />
 
@@ -80,7 +80,7 @@ const Contact = () => {
           // @ts-expect-error
           ref={formRef}
           onSubmit={handleSubmit}
-          className="mt-12 flex flex-col gap-8"
+          className="mt-10 flex flex-col gap-6"
         >
           {Object.keys(config.contact.form).map((input) => {
             const { span, placeholder } =
@@ -96,12 +96,19 @@ const Contact = () => {
                   value={form[`${input}`]}
                   onChange={handleChange}
                   placeholder={placeholder}
-                  className="bg-tertiary placeholder:text-secondary rounded-lg border-none px-6 py-4 font-medium text-white outline-none"
+                  className="form-field bg-tertiary placeholder:text-secondary/70 rounded-lg border-none px-5 py-3.5 text-[15px] font-normal text-white outline-none"
                   {...(input === "message" && { rows: 7 })}
                 />
               </label>
             );
           })}
+          <p className="text-[14px] leading-relaxed text-secondary">
+            Prefer email?{" "}
+            <a href="mailto:amnakhan1323690@gmail.com" className="font-medium text-white underline decoration-[#915EFF] underline-offset-4 hover:text-[#a78bfa]">
+              amnakhan1323690@gmail.com
+            </a>{" "}
+            · Gurugram, India
+          </p>
           <button
             type="submit"
             className="bg-[#915EFF] shadow-primary w-fit rounded-xl px-8 py-3 font-bold text-white shadow-md outline-none transition-all duration-300 hover:bg-[#7a4de0] hover:shadow-glow"

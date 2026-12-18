@@ -38,7 +38,11 @@ export const navLinks: TNavLink[] = [
   },
   {
     id: "work",
-    title: "Work",
+    title: "Experience",
+  },
+  {
+    id: "projects",
+    title: "Projects",
   },
   {
     id: "achievements",
@@ -52,20 +56,32 @@ export const navLinks: TNavLink[] = [
 
 const services: TService[] = [
   {
-    title: "Full Stack Engineer",
+    title: "Full-Stack Engineering",
     icon: web,
+    kind: "webdev",
+    description:
+      "React, Next.js and TypeScript front ends backed by Node.js and Python services — designed, built and shipped end to end.",
   },
   {
     title: "AI & LLM Integration",
     icon: mobile,
+    kind: "ai",
+    description:
+      "Retrieval-Augmented Generation, vector search and LLM features with citation-backed, production-ready answers.",
   },
   {
-    title: "Backend & API Developer",
+    title: "Backend & API Development",
     icon: backend,
+    kind: "system-design",
+    description:
+      "Event-driven APIs and real-time systems with Kafka, Redis, WebSockets and PostgreSQL at production scale.",
   },
   {
     title: "Cloud & Enterprise Systems",
     icon: creator,
+    kind: "cn",
+    description:
+      "Docker, CI/CD and cloud deployments for finance and monitoring platforms used across 35+ countries.",
   },
 ];
 
@@ -122,18 +138,6 @@ const technologies: TTechnology[] = [
 
 const experiences: TExperience[] = [
   {
-    title: "Software Engineer Intern",
-    companyName: "NCR Atleos",
-    icon: ncratleos,
-    iconBg: "#FFFFFF",
-    date: "Feb 2024 - Sep 2024",
-    points: [
-      "Owned frontend delivery for finance monitoring dashboards (React, JavaScript) as sole engineer, shipping reusable modules, responsive layouts, and real-time updates that eliminated 15+ hours/week across 3 business units.",
-      "Delivered a multi-step approval workflow UI with role-based views and REST API integration, sustaining 99.5% data accuracy across 10K+ monthly records.",
-      "Shipped ERP Wiki (Next.js 14 + React 18) covering 18+ modules with full-text search and CRUD flows, applying modern React patterns (hooks, context, suspense) and accessibility-first design.",
-    ],
-  },
-  {
     title: "Application Development Engineer-I",
     companyName: "NCR Atleos",
     icon: ncratleos,
@@ -146,11 +150,24 @@ const experiences: TExperience[] = [
       "Engineered real-time monitoring dashboards with React, WebSockets, and optimistic UI patterns; drove test coverage to 85%+ through automated tests and peer review, safeguarding release quality.",
     ],
   },
-];
+{
+    title: "Software Engineer Intern",
+    companyName: "NCR Atleos",
+    icon: ncratleos,
+    iconBg: "#FFFFFF",
+    date: "Feb 2024 - Sep 2024",
+    points: [
+      "Owned frontend delivery for finance monitoring dashboards (React, JavaScript) as sole engineer, shipping reusable modules, responsive layouts, and real-time updates that eliminated 15+ hours/week across 3 business units.",
+      "Delivered a multi-step approval workflow UI with role-based views and REST API integration, sustaining 99.5% data accuracy across 10K+ monthly records.",
+      "Shipped ERP Wiki (Next.js 14 + React 18) covering 18+ modules with full-text search and CRUD flows, applying modern React patterns (hooks, context, suspense) and accessibility-first design.",
+    ],
+  },
+  ];
 
 const projects: TProject[] = [
   {
     name: "NexusAI — Document Intelligence",
+    kind: "ai",
     description:
       "Developed a document intelligence platform with Retrieval-Augmented Generation (RAG), enabling natural-language Q&A with citation-backed, hallucination-resistant responses over uploaded PDF/DOCX documents. Implemented chunking, embedding, and vector search pipelines (ChromaDB, Ollama) with asynchronous processing and scalable multi-session chat management.",
     tags: [
@@ -173,6 +190,7 @@ const projects: TProject[] = [
   },
   {
     name: "Code with Amna — Interview Prep Platform",
+    kind: "dsa",
     description:
       "Architected a full-stack DSA interview-prep platform with 280+ curated problems across 4 languages, structured learning roadmaps, gamified progress tracking, and a full admin CMS. Built a sandboxed multi-language code execution engine (client-side JS/Python, Judge0-backed Java/C++), timed contests with live leaderboards, and an AI tutoring assistant - built solo, end-to-end.",
     tags: [
@@ -195,6 +213,7 @@ const projects: TProject[] = [
   },
   {
     name: "SyncBoard — Real-Time Kanban",
+    kind: "cn",
     description:
       "Built a real-time collaborative Kanban board with live cursors, presence, and chat. Next.js and TypeScript frontend with NextAuth, Prisma/PostgreSQL persistence, and a Socket.io server for instant board updates across users.",
     tags: [
@@ -217,6 +236,7 @@ const projects: TProject[] = [
   },
   {
     name: "Sentinel — Infrastructure Monitor",
+    kind: "system-design",
     description:
       "Designed and built a distributed infrastructure monitoring platform covering 26 microservices, with real-time health checks, p50/p95/p99 latency dashboards, and automated anomaly detection. Architected an event-driven ingestion pipeline (Kafka, TimescaleDB) supporting high-throughput telemetry and sub-second WebSocket updates.",
     tags: [

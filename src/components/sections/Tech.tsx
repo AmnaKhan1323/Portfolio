@@ -1,22 +1,72 @@
-import { BallCanvas } from "../canvas";
+import Tilt from "react-parallax-tilt";
+
 import { SectionWrapper } from "../../hoc";
 import { technologies } from "../../constants";
+import { Reveal } from "../Reveal";
+import { styles } from "../../constants/styles";
+
+const MARQUEE = [
+  "React", "Next.js", "TypeScript", "Node.js", "Python", "FastAPI",
+  "PostgreSQL", "Redis", "Kafka", "WebSockets", "Docker", "Tailwind CSS",
+  "RAG / LLM", "Vector Search", "CI/CD", "System Design",
+];
 
 const Tech = () => {
   return (
     <>
-      <div className="flex flex-row flex-wrap justify-center gap-10">
-        {technologies.map((technology) => (
-          <div className="group relative h-28 w-28" key={technology.name}>
-            <BallCanvas icon={technology.icon} />
-            {/* Tooltip on hover */}
-            <div className="pointer-events-none absolute -bottom-2 left-1/2 -translate-x-1/2 translate-y-2 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
-              <div className="whitespace-nowrap rounded-lg border border-white/10 bg-tertiary/90 px-3 py-1.5 text-[13px] font-semibold text-white shadow-lg shadow-black/30 backdrop-blur-md">
-                {technology.name}
+      <Reveal>
+        <p className={styles.sectionSubText}>Core stack</p>
+        <h2 className={styles.sectionHeadText}>Technologies.</h2>
+      </Reveal>
+
+      <div className="mt-12 grid grid-cols-3 gap-4 sm:mt-14 sm:grid-cols-4 sm:gap-5 lg:grid-cols-6">
+        {technologies.map((technology, index) => (
+          <Reveal key={technology.name} delay={(index % 6) * 80}>
+            <Tilt
+              tiltMaxAngleX={12}
+              tiltMaxAngleY={12}
+              glareEnable
+              glareColor="#915EFF"
+              glareMaxOpacity={0.1}
+              perspective={700}
+              scale={1.04}
+              transitionSpeed={1200}
+            >
+              <div
+                className="premium-card flex flex-col items-center gap-3 rounded-2xl px-3 py-6"
+                style={{ transformStyle: "preserve-3d" }}
+              >
+                <img
+                  src={technology.icon}
+                  alt={technology.name}
+                  className="h-12 w-12 object-contain sm:h-14 sm:w-14"
+                  style={{ transform: "translateZ(26px)" }}
+                  loading="lazy"
+                />
+                <span
+                  className="text-center text-[13px] font-medium text-white sm:text-[14px]"
+                  style={{ transform: "translateZ(16px)" }}
+                >
+                  {technology.name}
+                </span>
               </div>
-            </div>
-          </div>
+            </Tilt>
+          </Reveal>
         ))}
+      </div>
+
+      <div className="marquee mt-14" aria-hidden>
+        <div className="marquee-track">
+          {[...MARQUEE, ...MARQUEE].map((name, i) => (
+            <span
+              key={`${name}-${i}`}
+              className="whitespace-nowrap text-[15px] font-medium tracking-wide text-secondary/70"
+            >
+              {name}
+              <span className="ml-12 text-[#915eff]/60">·</span>
+            </span>
+          ))}
+        </div>
       </div>
     </>
   );

@@ -1,15 +1,15 @@
 export const styles = {
   paddingX: "sm:px-16 px-6",
-  paddingY: "sm:py-16 py-6",
-  padding: "sm:px-16 px-6 sm:py-16 py-10",
+  paddingY: "sm:py-24 py-14",
+  padding: "sm:px-16 px-6 sm:py-24 py-14",
 
   heroHeadText:
-    "font-black text-white lg:text-[80px] sm:text-[60px] xs:text-[50px] text-[40px] lg:leading-[98px] mt-2",
+    "font-bold tracking-tight text-white lg:text-[64px] sm:text-[52px] xs:text-[42px] text-[34px] lg:leading-[76px] leading-[1.15] mt-2",
   heroSubText:
-    "text-[#dfd9ff] font-medium lg:text-[30px] sm:text-[26px] xs:text-[20px] text-[16px] lg:leading-[40px]",
+    "text-[#cfc9e8] font-normal lg:text-[24px] sm:text-[22px] xs:text-[18px] text-[16px] lg:leading-[36px] leading-[28px]",
 
   sectionHeadText:
-    "text-white font-black md:text-[60px] sm:text-[50px] xs:text-[40px] text-[30px]",
+    "text-white font-bold tracking-tight md:text-[48px] sm:text-[40px] xs:text-[34px] text-[28px] leading-[1.15]",
   sectionSubText:
-    "sm:text-[18px] text-[14px] text-secondary uppercase tracking-wider",
+    "sm:text-[15px] text-[13px] font-medium text-secondary uppercase tracking-[0.18em]",
 };

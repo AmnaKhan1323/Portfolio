@@ -20,6 +20,7 @@ export type TTestimonial = {
 
 export type TProject = {
   description: string;
+  kind?: string;
   tags: {
     name: string;
     color: string;
@@ -35,7 +36,10 @@ export type TNavLink = {
   id: string;
 } & Required<Pick<TCommonProps, "title">>;
 
-export type TService = Required<Omit<TCommonProps, "name">>;
+export type TService = Required<Omit<TCommonProps, "name">> & {
+  kind?: string;
+  description?: string;
+};
 
 export type TMotion = {
   direction: "up" | "down" | "left" | "right" | "";

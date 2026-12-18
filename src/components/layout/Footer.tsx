@@ -12,7 +12,7 @@ const Footer = () => {
               Amna <span className="text-[#915EFF]">Khan</span>
             </h3>
             <p className="text-secondary mt-1 text-[14px]">
-              Full Stack Engineer
+              Full-Stack Software Engineer · Creator, Code with Amna
             </p>
           </div>
 
@@ -23,6 +23,9 @@ const Footer = () => {
             </a>
             <a href="#work" className="footer-link text-[14px]">
               Experience
+            </a>
+            <a href="#projects" className="footer-link text-[14px]">
+              Projects
             </a>
             <a href="#achievements" className="footer-link text-[14px]">
               Achievements
@@ -72,7 +75,7 @@ const Footer = () => {
         <div className="mt-8 border-t border-[#915EFF]/10 pt-8">
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <p className="text-secondary text-[13px]">
-              © {currentYear} Amna Khan. Crafted with passion & precision.
+              © {currentYear} Amna Khan. All rights reserved.
             </p>
             <p className="text-secondary text-[13px]">
               Built with React.js, Three.js & TailwindCSS |{" "}

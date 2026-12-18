@@ -46,7 +46,7 @@ export const config: TConfig = {
   },
   hero: {
     name: "Amna Khan",
-    p: ["Software Engineer", "Building scalable web systems & AI-powered platforms"],
+    p: ["Full-Stack Software Engineer", "Building scalable web systems and AI-powered platforms used in production across 35+ countries."],
   },
   contact: {
     p: "Get in touch",
