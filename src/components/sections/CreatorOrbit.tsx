@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 
 const BADGES = [
-  { title: "Creator", proof: "Code with Amna", href: "https://codewithamna.vercel.app", color: "#ec4899" },
+  { title: "Creator", proof: "Code with Amna", href: "https://www.instagram.com/code.with.amna", color: "#ec4899" },
   { title: "Full-Stack Engineer", proof: "3 years experience", href: "https://www.linkedin.com/in/amna-khan-38843b204", color: "#915eff" },
   { title: "AI Builder", proof: "RAG / LLM products", href: "https://nexusai-seven-peach.vercel.app", color: "#22d3ee" },
-  { title: "React · Next.js · TypeScript", proof: "Node · Python · FastAPI", href: "https://github.com/AmnaKhan1323", color: "#fb923c" },
+  { title: "React · Next.js · TypeScript", proof: "Node · Python · FastAPI", href: "https://amnakhan1323.github.io/Portfolio/", color: "#fb923c" },
   { title: "500+ Users", proof: "35+ countries", href: "https://www.linkedin.com/in/amna-khan-38843b204", color: "#4ade80" },
   { title: "Live Products", proof: "NexusAI · SyncBoard · Sentinel · 35+ GitHub repos", href: "https://github.com/AmnaKhan1323?tab=repositories", color: "#facc15" },
 ];
