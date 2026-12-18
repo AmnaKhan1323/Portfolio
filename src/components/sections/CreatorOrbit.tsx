@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 const BADGES = [
   { title: "Creator", proof: "Code with Amna", href: "https://codewithamna.vercel.app", color: "#ec4899" },
-  { title: "Full-Stack Engineer", proof: "3 years experience", href: "https://amnakhan1323.github.io/Portfolio/", color: "#915eff" },
+  { title: "Full-Stack Engineer", proof: "3 years experience", href: "https://www.linkedin.com/in/amna-khan-38843b204", color: "#915eff" },
   { title: "AI Builder", proof: "RAG / LLM products", href: "https://nexusai-seven-peach.vercel.app", color: "#22d3ee" },
   { title: "React · Next.js · TypeScript", proof: "Node · Python · FastAPI", href: "https://github.com/AmnaKhan1323", color: "#fb923c" },
   { title: "500+ Users", proof: "35+ countries", href: "https://www.linkedin.com/in/amna-khan-38843b204", color: "#4ade80" },
