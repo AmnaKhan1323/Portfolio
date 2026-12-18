@@ -6,7 +6,7 @@ const BADGES = [
   { title: "AI Builder", proof: "RAG / LLM products", href: "https://nexusai-seven-peach.vercel.app", color: "#22d3ee" },
   { title: "React · Next.js · TypeScript", proof: "Node · Python · FastAPI", href: "https://github.com/AmnaKhan1323", color: "#fb923c" },
   { title: "500+ Users", proof: "35+ countries", href: "https://www.linkedin.com/in/amna-khan-38843b204", color: "#4ade80" },
-  { title: "Live Products", proof: "NexusAI · SyncBoard · Sentinel · 35+ GitHub repos", href: "https://github.com/AmnaKhan1323", color: "#facc15" },
+  { title: "Live Products", proof: "NexusAI · SyncBoard · Sentinel · 35+ GitHub repos", href: "https://github.com/AmnaKhan1323?tab=repositories", color: "#facc15" },
 ];
 
 let audioCtx: AudioContext | null = null;
