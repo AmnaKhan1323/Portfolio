@@ -124,7 +124,7 @@ export const Counter = ({
 
   return (
     <span ref={ref}>
-      {display}
+      {display.toLocaleString("en-IN")}
       {suffix}
     </span>
   );

@@ -14,6 +14,7 @@ const stats = [
   { value: 500, suffix: "+", label: "Production Users", link: LINKEDIN },
   { value: 35, suffix: "+", label: "Countries Served", link: LINKEDIN },
   { value: 90, suffix: "+", label: "Lighthouse Score", link: LINKEDIN },
+  { value: 4226, suffix: "", label: "LinkedIn Followers", link: LINKEDIN },
 ];
 
 /* Clean line icons (no emoji) */
@@ -84,7 +85,7 @@ const Achievements = () => {
           <h2 className={styles.sectionHeadText}>Achievements.</h2>
         </motion.div>
 
-        <div className="mt-12 grid grid-cols-2 gap-5 sm:mt-14 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-2 gap-5 sm:mt-14 lg:grid-cols-5">
           {stats.map((stat, index) => (
             <Reveal key={stat.label} delay={index * 110}>
               <a
