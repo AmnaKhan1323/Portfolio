@@ -1,9 +1,7 @@
-import Tilt from "react-parallax-tilt";
-
 import { SectionWrapper } from "../../hoc";
-import { technologies } from "../../constants";
 import { Reveal } from "../Reveal";
 import { styles } from "../../constants/styles";
+import SkillBallsCanvas from "../canvas/SkillBalls";
 
 const MARQUEE = [
   "React", "Next.js", "TypeScript", "Node.js", "Python", "FastAPI",
@@ -17,43 +15,17 @@ const Tech = () => {
       <Reveal>
         <p className={styles.sectionSubText}>Core stack</p>
         <h2 className={styles.sectionHeadText}>Technologies.</h2>
+        <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-secondary sm:text-[16px]">
+          The stack behind production systems used by 500+ users across 35+
+          countries — hover or tap a ball to play with it.
+        </p>
       </Reveal>
 
-      <div className="mt-12 grid grid-cols-3 gap-4 sm:mt-14 sm:grid-cols-4 sm:gap-5 lg:grid-cols-6">
-        {technologies.map((technology, index) => (
-          <Reveal key={technology.name} delay={(index % 6) * 80}>
-            <Tilt
-              tiltMaxAngleX={12}
-              tiltMaxAngleY={12}
-              glareEnable
-              glareColor="#915EFF"
-              glareMaxOpacity={0.1}
-              perspective={700}
-              scale={1.04}
-              transitionSpeed={1200}
-            >
-              <div
-                className="premium-card flex flex-col items-center gap-3 rounded-2xl px-3 py-6"
-                style={{ transformStyle: "preserve-3d" }}
-              >
-                <img
-                  src={technology.icon}
-                  alt={technology.name}
-                  className="h-12 w-12 object-contain sm:h-14 sm:w-14"
-                  style={{ transform: "translateZ(26px)" }}
-                  loading="lazy"
-                />
-                <span
-                  className="text-center text-[13px] font-medium text-white sm:text-[14px]"
-                  style={{ transform: "translateZ(16px)" }}
-                >
-                  {technology.name}
-                </span>
-              </div>
-            </Tilt>
-          </Reveal>
-        ))}
-      </div>
+      <Reveal delay={120}>
+        <div className="premium-card mt-10 rounded-3xl px-2 py-4 sm:mt-12 sm:px-6">
+          <SkillBallsCanvas />
+        </div>
+      </Reveal>
 
       <div className="marquee mt-14" aria-hidden>
         <div className="marquee-track">

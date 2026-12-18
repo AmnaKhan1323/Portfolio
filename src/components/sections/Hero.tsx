@@ -42,14 +42,14 @@ const Hero = () => {
           animate="show"
           className="pointer-events-auto max-w-3xl"
         >
-          <motion.p
-            variants={item}
-            className="text-[13px] font-semibold uppercase tracking-[0.22em] text-[#a78bfa]"
-          >
-            Gurugram, India · Open to SDE-2 / Full-Stack roles
+          <motion.p variants={item}>
+            <span className="open-pill">
+              <span className="open-dot" aria-hidden />
+              Gurugram, India · Open to SDE-2 / Full-Stack roles
+            </span>
           </motion.p>
           <motion.h1 variants={item} className={`${styles.heroHeadText} text-white`}>
-            Hi, I&apos;m <span className="text-[#915EFF]">{config.hero.name}</span>
+            Hi, I&apos;m <span className="hero-name-gradient">{config.hero.name}</span>
           </motion.h1>
           <motion.p variants={item} className={`${styles.heroSubText} mt-3`}>
             <span className="font-semibold text-white">{config.hero.p[0]}</span>

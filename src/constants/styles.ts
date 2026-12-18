@@ -9,7 +9,7 @@ export const styles = {
     "text-[#cfc9e8] font-normal lg:text-[24px] sm:text-[22px] xs:text-[18px] text-[16px] lg:leading-[36px] leading-[28px]",
 
   sectionHeadText:
-    "text-white font-bold tracking-tight md:text-[48px] sm:text-[40px] xs:text-[34px] text-[28px] leading-[1.15]",
+    "section-head text-white font-bold tracking-tight md:text-[48px] sm:text-[40px] xs:text-[34px] text-[28px] leading-[1.15]",
   sectionSubText:
     "sm:text-[15px] text-[13px] font-medium text-secondary uppercase tracking-[0.18em]",
 };

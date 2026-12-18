@@ -528,3 +528,26 @@ html,body{overflow-x:clip;max-width:100%}
   .premium-card::after{display:none}
   * { scroll-behavior: auto !important; }
 }
+
+/* --- Premium 3D polish (skills balls + recruiter-first touches) --- */
+#cursor-glow{position:fixed;left:0;top:0;width:520px;height:520px;border-radius:9999px;pointer-events:none;z-index:1;opacity:0;transition:opacity .6s ease;background:radial-gradient(circle,rgba(145,94,255,.13) 0%,rgba(99,102,241,.06) 38%,transparent 68%)}
+@media (pointer:coarse){#cursor-glow{display:none}}
+.hero-name-gradient{background:linear-gradient(100deg,#915eff 20%,#c4b5fd 42%,#38bdf8 58%,#915eff 80%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:heroNameShine 7s ease-in-out infinite}
+@keyframes heroNameShine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.open-pill{display:inline-flex;align-items:center;gap:.55rem;padding:.42rem .95rem;border-radius:9999px;border:1px solid rgba(145,94,255,.4);background:rgba(145,94,255,.1);backdrop-filter:blur(6px);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#c4b5fd}
+.open-dot{width:8px;height:8px;border-radius:9999px;background:#34d399;box-shadow:0 0 0 0 rgba(52,211,153,.55);animation:openPulse 2.2s ease-out infinite}
+@keyframes openPulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.section-head{position:relative;padding-bottom:.55rem}
+.section-head::after{content:"";position:absolute;left:2px;bottom:0;height:4px;width:74px;border-radius:9999px;background:linear-gradient(90deg,#915eff,#38bdf8);box-shadow:0 4px 18px rgba(145,94,255,.45)}
+.skill-balls canvas{cursor:grab}
+.skill-balls canvas:active{cursor:grabbing}
+/* Experience timeline cards: 3D lift on hover */
+.vertical-timeline-element-content{border:1px solid rgba(145,94,255,.16);border-radius:18px !important;box-shadow:0 18px 44px -22px rgba(0,0,0,.75) !important;transition:transform .45s cubic-bezier(.22,1,.36,1),border-color .45s ease,box-shadow .45s ease}
+.vertical-timeline-element-content:hover{transform:translateY(-5px);border-color:rgba(145,94,255,.45);box-shadow:0 30px 60px -24px rgba(99,102,241,.5) !important}
+.vertical-timeline-element-icon{box-shadow:0 0 0 4px rgba(145,94,255,.22),0 10px 26px -8px rgba(145,94,255,.65) !important}
+@media (prefers-reduced-motion: reduce){
+  .hero-name-gradient,.open-dot{animation:none !important}
+  #cursor-glow{display:none}
+  .vertical-timeline-element-content{transition:none}
+  .vertical-timeline-element-content:hover{transform:none}
+}
