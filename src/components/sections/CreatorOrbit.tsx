@@ -109,15 +109,6 @@ const CreatorOrbit = () => {
       </p>
 
       <div className="relative mx-auto mt-10 aspect-square w-[min(92vw,640px)]">
-        {/* rotating conic ring */}
-        <div
-          className="co-ring absolute left-1/2 top-1/2 aspect-square w-[38%] sm:w-[40%] -translate-x-1/2 -translate-y-1/2 rounded-full"
-          style={{
-            background: "conic-gradient(from 0deg,#915eff,#ec4899,#22d3ee,#facc15,#4ade80,#915eff)",
-            animation: "co-ring 9s linear infinite",
-            filter: "blur(1px)", opacity: 0.9,
-          }}
-        />
         {/* center photo */}
         <div
           className="co-photo absolute left-1/2 top-1/2 z-10 aspect-square w-[34%] sm:w-[36%] overflow-hidden rounded-full border-4 border-[#050816]"
