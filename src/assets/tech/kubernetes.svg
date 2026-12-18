@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="k8s" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4d8bf5"/>
+      <stop offset="1" stop-color="#326CE5"/>
+    </linearGradient>
+  </defs>
+  <polygon points="128.0,16.0 215.6,58.2 237.2,152.9 176.6,228.9 79.4,228.9 18.8,152.9 40.4,58.2" fill="url(#k8s)"/>
+  <line x1="128.0" y1="98.0" x2="128.0" y2="40.0" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="128.0" cy="40.0" r="11" fill="#ffffff"/>
+  <line x1="151.5" y1="109.3" x2="196.8" y2="73.1" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="196.8" cy="73.1" r="11" fill="#ffffff"/>
+  <line x1="157.2" y1="134.7" x2="213.8" y2="147.6" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="213.8" cy="147.6" r="11" fill="#ffffff"/>
+  <line x1="141.0" y1="155.0" x2="166.2" y2="207.3" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="166.2" cy="207.3" r="11" fill="#ffffff"/>
+  <line x1="115.0" y1="155.0" x2="89.8" y2="207.3" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="89.8" cy="207.3" r="11" fill="#ffffff"/>
+  <line x1="98.8" y1="134.7" x2="42.2" y2="147.6" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="42.2" cy="147.6" r="11" fill="#ffffff"/>
+  <line x1="104.5" y1="109.3" x2="59.2" y2="73.1" stroke="#ffffff" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="59.2" cy="73.1" r="11" fill="#ffffff"/>
+  <circle cx="128" cy="128" r="34" fill="none" stroke="#ffffff" stroke-width="13"/>
+</svg>

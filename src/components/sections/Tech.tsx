@@ -5,8 +5,8 @@ import SkillIcons from "./SkillIcons";
 
 const MARQUEE = [
   "React", "Next.js", "TypeScript", "Node.js", "Python", "FastAPI",
-  "PostgreSQL", "Redis", "Kafka", "WebSockets", "Docker", "Tailwind CSS",
-  "RAG / LLM", "Vector Search", "CI/CD", "System Design",
+  "PostgreSQL", "Redis", "Kafka", "WebSockets", "Docker", "Kubernetes", "Tailwind CSS",
+  "AI Agents", "RAG / LLM", "Vector Search", "CI/CD", "System Design",
 ];
 
 const Tech = () => {

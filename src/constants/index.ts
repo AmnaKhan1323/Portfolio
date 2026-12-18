@@ -23,6 +23,8 @@ import {
   git,
   docker,
   aws,
+  kubernetes,
+  aiAgents,
   redux,
   ncratleos,
   nexusai,
@@ -125,6 +127,14 @@ const technologies: TTechnology[] = [
   {
     name: "Docker",
     icon: docker,
+  },
+  {
+    name: "Kubernetes",
+    icon: kubernetes,
+  },
+  {
+    name: "AI Agents",
+    icon: aiAgents,
   },
   {
     name: "Redux Toolkit",

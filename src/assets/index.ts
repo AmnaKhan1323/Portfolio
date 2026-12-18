@@ -24,6 +24,8 @@ import nextjs from "./tech/nextjs.svg";
 import python from "./tech/python.svg";
 import postgresql from "./tech/postgresql.svg";
 import aws from "./tech/aws.svg";
+import kubernetes from "./tech/kubernetes.svg";
+import aiAgents from "./tech/ai-agents.svg";
 
 import meta from "./company/meta.png";
 import shopify from "./company/shopify.png";
@@ -68,6 +70,8 @@ export {
   python,
   postgresql,
   aws,
+  kubernetes,
+  aiAgents,
   meta,
   shopify,
   starbucks,

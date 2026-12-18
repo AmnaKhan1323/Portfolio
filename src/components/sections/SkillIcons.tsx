@@ -6,7 +6,7 @@ import { technologies } from "../../constants";
  * continuously swings/rotates in 3D and floats, staggered.
  */
 const SkillIcons = () => (
-  <ul className="grid grid-cols-3 gap-x-4 gap-y-10 px-2 py-8 sm:grid-cols-4 sm:gap-x-6 sm:px-6 lg:grid-cols-6">
+  <ul className="grid grid-cols-3 gap-x-4 gap-y-10 px-2 py-8 sm:grid-cols-4 sm:gap-x-6 sm:px-6 lg:grid-cols-7">
     {technologies.map((tech, i) => (
       <li
         key={tech.name}
