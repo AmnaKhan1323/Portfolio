@@ -1,7 +1,7 @@
 import { SectionWrapper } from "../../hoc";
 import { Reveal } from "../Reveal";
 import { styles } from "../../constants/styles";
-import SkillBallsCanvas from "../canvas/SkillBalls";
+import SkillIcons from "./SkillIcons";
 
 const MARQUEE = [
   "React", "Next.js", "TypeScript", "Node.js", "Python", "FastAPI",
@@ -17,13 +17,13 @@ const Tech = () => {
         <h2 className={styles.sectionHeadText}>Technologies.</h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-secondary sm:text-[16px]">
           The stack behind production systems used by 500+ users across 35+
-          countries — hover or tap a ball to play with it.
+          countries.
         </p>
       </Reveal>
 
       <Reveal delay={120}>
         <div className="premium-card mt-10 rounded-3xl px-2 py-4 sm:mt-12 sm:px-6">
-          <SkillBallsCanvas />
+          <SkillIcons />
         </div>
       </Reveal>
 
