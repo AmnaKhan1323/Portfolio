@@ -111,7 +111,7 @@ const CreatorOrbit = () => {
       <div className="relative mx-auto mt-10 aspect-square w-[min(92vw,640px)]">
         {/* rotating conic ring */}
         <div
-          className="co-ring absolute left-1/2 top-1/2 aspect-square w-[46%] sm:w-[50%] -translate-x-1/2 -translate-y-1/2 rounded-full"
+          className="co-ring absolute left-1/2 top-1/2 aspect-square w-[38%] sm:w-[40%] -translate-x-1/2 -translate-y-1/2 rounded-full"
           style={{
             background: "conic-gradient(from 0deg,#915eff,#ec4899,#22d3ee,#facc15,#4ade80,#915eff)",
             animation: "co-ring 9s linear infinite",
@@ -120,7 +120,7 @@ const CreatorOrbit = () => {
         />
         {/* center photo */}
         <div
-          className="co-photo absolute left-1/2 top-1/2 z-10 aspect-square w-[42%] sm:w-[46%] overflow-hidden rounded-full border-4 border-[#050816]"
+          className="co-photo absolute left-1/2 top-1/2 z-10 aspect-square w-[34%] sm:w-[36%] overflow-hidden rounded-full border-4 border-[#050816]"
           style={{
             transform: "translate(-50%,-50%)",
             background: "radial-gradient(circle at 50% 35%, #2a1b5e 0%, #12082e 55%, #050816 100%)",
@@ -140,7 +140,7 @@ const CreatorOrbit = () => {
         <div className={`absolute inset-0 ${orbiting ? "co-orbiting" : ""}`}>
           {BADGES.map((b, i) => {
             const angle = (i / BADGES.length) * Math.PI * 2 - Math.PI / 2;
-            const radius = 36; // % of container — far from face
+            const radius = 38; // % of container — badges fully clear of photo
             const x = 50 + radius * Math.cos(angle);
             const y = 50 + radius * Math.sin(angle);
             if (i >= shown) return null;
@@ -151,7 +151,7 @@ const CreatorOrbit = () => {
                 target="_blank"
                 rel="noreferrer"
                 onClick={() => { ensureAudio(); clickSound(); }}
-                className="co-badge group absolute z-20 block w-[28%] max-w-[170px] rounded-2xl px-3 py-2 text-center backdrop-blur-md transition-transform hover:scale-105 sm:px-4 sm:py-3"
+                className="co-badge group absolute z-20 block w-[24%] max-w-[160px] rounded-2xl px-3 py-2 text-center backdrop-blur-md transition-transform hover:scale-105 sm:px-4 sm:py-3"
                 style={{
                   left: `${x}%`, top: `${y}%`,
                   transform: "translate(-50%,-50%)",
