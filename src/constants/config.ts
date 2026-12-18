@@ -68,7 +68,7 @@ export const config: TConfig = {
       p: "Introduction",
       h2: "Overview.",
       content: `Software Engineer with 3 years of experience shipping production web
-      production systems at NCR Atleos. I deliver
+      systems serving 500+ users across 35+ countries at NCR Atleos. I deliver
       high-performance React/Next.js/TypeScript applications (40% smaller bundles,
       50% faster loads) and distributed, event-driven backend systems using Kafka,
       Redis, and WebSockets. At NCR Atleos I've built an Automated Invoice System,
