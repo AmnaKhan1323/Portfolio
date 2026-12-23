@@ -90,10 +90,9 @@ export const config: TConfig = {
     works: {
       p: "My work",
       h2: "Projects.",
-      content: `Each project below is a complete full-stack application with its own
-    GitHub repo, README with system design diagrams, and production-grade architecture.
-    Click the GitHub icon on any card to explore the source code, or open the
-    live demo link to try it.`,
+      content: `Each project below is a complete full-stack application with
+    production-grade architecture and a live deployment. Open the live demo
+    to try it, or explore the source code where the repository is public.`,
     },
   },
 };

@@ -34,6 +34,20 @@ const Contact = () => {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement> | undefined) => {
     if (e === undefined) return;
     e.preventDefault();
+
+    // No EmailJS config in the deployed build — fall back to the visitor's
+    // own mail app instead of failing with "Something went wrong."
+    if (
+      !emailjsConfig.serviceId ||
+      !emailjsConfig.templateId ||
+      !emailjsConfig.accessToken
+    ) {
+      const subject = encodeURIComponent(`Portfolio message from ${form.name || "a visitor"}`);
+      const body = encodeURIComponent(`${form.message}\n\n— ${form.name} (${form.email})`);
+      window.location.href = `mailto:${config.html.email}?subject=${subject}&body=${body}`;
+      return;
+    }
+
     setLoading(true);
 
     emailjs

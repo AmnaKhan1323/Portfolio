@@ -218,7 +218,7 @@ const projects: TProject[] = [
       },
     ],
     image: coderise,
-    sourceCodeLink: "https://github.com/AmnaKhan1323/code-with-amna",
+    // Repo is private — no public Source link (it 404s for visitors).
     liveLink: "https://codewithamna.vercel.app",
   },
   {

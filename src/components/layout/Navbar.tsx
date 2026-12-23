@@ -69,7 +69,7 @@ const Navbar = () => {
           </p>
         </Link>
 
-        <ul className="hidden list-none flex-row items-center gap-10 sm:flex">
+        <ul className="hidden list-none flex-row items-center gap-10 lg:flex">
           {navLinks.map((nav) => (
             <li
               key={nav.id}
@@ -102,7 +102,7 @@ const Navbar = () => {
           </li>
         </ul>
 
-        <div className="flex flex-1 items-center justify-end sm:hidden">
+        <div className="flex flex-1 items-center justify-end lg:hidden">
           <img
             src={toggle ? close : menu}
             alt="menu"
