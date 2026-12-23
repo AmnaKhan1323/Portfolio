@@ -176,6 +176,20 @@ const experiences: TExperience[] = [
 
 const projects: TProject[] = [
   {
+    name: "AI Interview OS — AI Interview Coach",
+    kind: "ai",
+    description:
+      "Free AI interview coach: paste resume + job description for skill-match and gap analysis, then mock interviews with voice mode and instant answer scoring, a live coding runner, a system-design builder, and RAG knowledge search. Built with Next.js, TypeScript, GraphQL, RAG, LangGraph and MCP tool definitions, Kafka event design, Docker and Kubernetes manifests.",
+    tags: [
+      { name: "next.js-typescript", color: "blue-text-gradient" },
+      { name: "graphql-rag", color: "green-text-gradient" },
+      { name: "langgraph-mcp", color: "violet-text-gradient" },
+    ],
+    image: nexusai,
+    sourceCodeLink: "https://github.com/AmnaKhan1323/ai-interview-os",
+    liveLink: "https://ai-interview-os-amna.vercel.app",
+  },
+  {
     name: "NexusAI — Document Intelligence",
     kind: "ai",
     description:
