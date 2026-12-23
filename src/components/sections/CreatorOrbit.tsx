@@ -75,9 +75,6 @@ const CreatorOrbit = () => {
       <p className="text-center text-[13px] font-medium uppercase tracking-[0.18em] text-secondary">
         Creator, Code with Amna
       </p>
-      <h2 className="mt-2 text-center text-[28px] font-bold tracking-tight text-white sm:text-[40px]">
-        Proof, not promises.
-      </h2>
       <p className="mx-auto mt-3 max-w-xl text-center text-sm leading-relaxed text-secondary sm:text-base">
         Every claim around this photo links to its proof — open any badge to verify it yourself.
       </p>
