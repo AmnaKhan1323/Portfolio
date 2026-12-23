@@ -87,7 +87,7 @@ const Achievements = () => {
 
         <div className="mt-12 grid grid-cols-2 gap-5 sm:mt-14 lg:grid-cols-5">
           {stats.map((stat, index) => (
-            <Reveal key={stat.label} delay={index * 110}>
+            <Reveal key={stat.label} delay={index * 110} className={index === stats.length - 1 ? "col-span-2 lg:col-span-1" : ""}>
               <a
                 href={stat.link}
                 target="_blank"

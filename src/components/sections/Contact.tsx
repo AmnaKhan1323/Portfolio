@@ -110,6 +110,8 @@ const Contact = () => {
                   value={form[`${input}`]}
                   onChange={handleChange}
                   placeholder={placeholder}
+                  required
+                  autoComplete={input === "name" ? "name" : input === "email" ? "email" : "off"}
                   className="form-field bg-tertiary placeholder:text-secondary/70 rounded-lg border-none px-5 py-3.5 text-[15px] font-normal text-white outline-none"
                   {...(input === "message" && { rows: 7 })}
                 />

@@ -59,7 +59,7 @@
   );
 }
 
-.green-pink-gradient {
+.indigo-violet-gradient {
   background: "#00cea8";
   background: linear-gradient(90.13deg, #6366f1 1.9%, #915eff 97.5%);
   background: -webkit-linear-gradient(-90.13deg, #6366f1 1.9%, #915eff 97.5%);
@@ -114,7 +114,7 @@
   -webkit-text-fill-color: transparent;
 }
 
-.pink-text-gradient {
+.violet-text-gradient {
   background: #915eff; /* fallback for old browsers */
   background: -webkit-linear-gradient(
     to top,

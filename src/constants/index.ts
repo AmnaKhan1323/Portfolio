@@ -191,7 +191,7 @@ const projects: TProject[] = [
       },
       {
         name: "ollama-rag",
-        color: "pink-text-gradient",
+        color: "violet-text-gradient",
       },
     ],
     image: nexusai,
@@ -214,7 +214,7 @@ const projects: TProject[] = [
       },
       {
         name: "openai-judge0",
-        color: "pink-text-gradient",
+        color: "violet-text-gradient",
       },
     ],
     image: coderise,
@@ -237,7 +237,7 @@ const projects: TProject[] = [
       },
       {
         name: "prisma-postgresql",
-        color: "pink-text-gradient",
+        color: "violet-text-gradient",
       },
     ],
     image: syncboard,
@@ -260,7 +260,7 @@ const projects: TProject[] = [
       },
       {
         name: "aws-docker",
-        color: "pink-text-gradient",
+        color: "violet-text-gradient",
       },
     ],
     image: sentinel,

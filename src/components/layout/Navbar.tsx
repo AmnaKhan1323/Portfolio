@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
 
 import { styles } from "../../constants/styles";
 import { navLinks } from "../../constants";
@@ -56,18 +55,20 @@ const Navbar = () => {
       }`}
     >
       <div className="mx-auto flex w-full max-w-7xl items-center justify-between">
-        <Link
-          to="/"
+        <a
+          href={import.meta.env.BASE_URL}
+          aria-label="Amna Khan — back to top"
           className="flex items-center gap-2"
-          onClick={() => {
-            window.scrollTo(0, 0);
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
           }}
         >
           <img src={logo} alt="logo" className="h-9 w-9 object-contain" />
           <p className="flex cursor-pointer text-[18px] font-bold text-white ">
             Amna <span className="text-[#915EFF] ml-1">Khan</span>
           </p>
-        </Link>
+        </a>
 
         <ul className="hidden list-none flex-row items-center gap-10 lg:flex">
           {navLinks.map((nav) => (
@@ -103,12 +104,20 @@ const Navbar = () => {
         </ul>
 
         <div className="flex flex-1 items-center justify-end lg:hidden">
-          <img
-            src={toggle ? close : menu}
-            alt="menu"
-            className="h-[28px] w-[28px] object-contain"
+          <button
+            type="button"
+            aria-label={toggle ? "Close menu" : "Open menu"}
+            aria-expanded={toggle}
+            className="flex h-11 w-11 items-center justify-center"
             onClick={() => setToggle(!toggle)}
-          />
+          >
+            <img
+              src={toggle ? close : menu}
+              alt=""
+              aria-hidden
+              className="h-[28px] w-[28px] object-contain"
+            />
+          </button>
 
           <div
             className={`${
