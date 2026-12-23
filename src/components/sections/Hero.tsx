@@ -45,7 +45,7 @@ const Hero = () => {
           <motion.p variants={item}>
             <span className="open-pill">
               <span className="open-dot" aria-hidden />
-              Gurugram, India · Open to SDE-2 / Full-Stack roles
+              Gurugram, India · Full-Stack Software Engineer
             </span>
           </motion.p>
           <motion.h1 variants={item} className={`${styles.heroHeadText} text-white`}>
@@ -61,7 +61,7 @@ const Hero = () => {
               href="#contact"
               className="hero-cta-btn rounded-full bg-[#915EFF] px-8 py-3 text-[15px] font-semibold text-white shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#7a4de0] hover:shadow-[#915EFF]/30"
             >
-              Hire Me
+              Contact
             </a>
             <a
               href="https://drive.google.com/file/d/1T2sx8rV-JDPwUPwfZVGeqxLEk1Irbr_K/view?usp=sharing"

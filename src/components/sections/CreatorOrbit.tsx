@@ -76,7 +76,7 @@ const CreatorOrbit = () => {
         Creator, Code with Amna
       </p>
       <p className="mx-auto mt-3 max-w-xl text-center text-sm leading-relaxed text-secondary sm:text-base">
-        Every claim around this photo links to its proof — open any badge to verify it yourself.
+        Building production products, teaching DSA and system design, and shipping in public.
       </p>
 
       <div className="relative mx-auto mt-10 aspect-square w-[min(92vw,640px)]">
@@ -127,7 +127,7 @@ const CreatorOrbit = () => {
                 <span
                   className="mx-auto mt-1.5 flex h-6 w-6 items-center justify-center rounded-full text-[11px] sm:h-7 sm:w-7"
                   style={{ background: b.color, boxShadow: `0 0 12px ${b.color}` }}
-                  aria-label={`Open proof for ${b.title}`}
+                  aria-label={`Open ${b.title}`}
                 >
                   <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                     <path d="M7 17L17 7M9 7h8v8" />
