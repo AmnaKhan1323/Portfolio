@@ -30,6 +30,17 @@ const ICONS: Record<string, string> = {
   cpu: "M9 9h6v6H9zM5 5h14v14H5zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3",
 };
 
+const openSourcePRs = [
+  { name: "Supabase #55829", href: "https://github.com/supabase/supabase/pull/55829" },
+  { name: "Next.js #103850", href: "https://github.com/vercel/next.js/pull/103850" },
+  { name: "httpx #3989", href: "https://github.com/encode/httpx/pull/3989" },
+  { name: "tRPC #8381", href: "https://github.com/trpc/trpc/pull/8381" },
+  {
+    name: "Testing Library #1425",
+    href: "https://github.com/testing-library/dom-testing-library/pull/1425",
+  },
+];
+
 const achievements = [
   {
     title: "6-Star Problem Solving on HackerRank",
@@ -187,6 +198,29 @@ const Achievements = () => {
               </a>
             </Reveal>
           ))}
+        </div>
+
+        <div className="premium-card mt-6 rounded-2xl p-6 sm:p-7">
+          <h3 className="text-[20px] font-semibold text-white">
+            Open Source Contributions
+          </h3>
+          <p className="mt-2 text-[14px] leading-[23px] text-secondary">
+            Five pull requests currently open / under review across Supabase,
+            Next.js, httpx, tRPC and Testing Library.
+          </p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            {openSourcePRs.map((pr) => (
+              <a
+                key={pr.href}
+                href={pr.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border border-[#915EFF]/40 bg-[#915EFF]/10 px-4 py-2 text-[13px] font-medium text-white transition hover:bg-[#915EFF]/20"
+              >
+                {pr.name} ↗
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </div>
