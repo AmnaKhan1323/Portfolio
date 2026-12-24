@@ -176,10 +176,10 @@ const experiences: TExperience[] = [
 
 const projects: TProject[] = [
   {
-    name: "AI Interview OS — AI Interview Coach",
+    name: "AI Interview OS — Structured Hiring Platform",
     kind: "ai",
     description:
-      "Free AI interview coach: paste resume + job description for skill-match and gap analysis, then mock interviews with voice mode and instant answer scoring, a live coding runner, a system-design builder, and RAG knowledge search. Built with Next.js, TypeScript, GraphQL, RAG, LangGraph and MCP tool definitions, Kafka event design, Docker and Kubernetes manifests.",
+      "Autonomous structured-hiring platform: companies define their own interview structure for 18 tech roles and the platform conducts every round end to end — advanced DSA, system design and role deep-dives with scoring, pass/fail gates, anti-cheating integrity signals and exportable decision packets. Mock-interview practice included. Built with Next.js, TypeScript, GraphQL, RAG, LangGraph, MCP, Kafka, Docker and Kubernetes.",
     tags: [
       { name: "next.js-typescript", color: "blue-text-gradient" },
       { name: "graphql-rag", color: "green-text-gradient" },
