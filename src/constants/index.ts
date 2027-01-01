@@ -187,7 +187,7 @@ const projects: TProject[] = [
     ],
     image: nexusai,
     sourceCodeLink: "https://github.com/AmnaKhan1323/ai-interview-os",
-    liveLink: "https://ai-interview-os-amna.vercel.app",
+    liveLink: "https://amnakhan1323.github.io/ai-interview-os/",
   },
   {
     name: "NexusAI — Document Intelligence",
@@ -210,7 +210,7 @@ const projects: TProject[] = [
     ],
     image: nexusai,
     sourceCodeLink: "https://github.com/AmnaKhan1323/nexusai",
-    liveLink: "https://nexusai-seven-peach.vercel.app",
+    liveLink: "https://amnakhan1323.github.io/nexusai/",
   },
   {
     name: "Code with Amna — Interview Prep Platform",

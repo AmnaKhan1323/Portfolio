@@ -82,7 +82,7 @@ const achievements = [
     description:
       "Built AI-powered platforms with Python, FastAPI, RAG architecture and ChromaDB vector search — see NexusAI and Code with Amna.",
     icon: "cpu",
-    link: "https://nexusai-seven-peach.vercel.app",
+    link: "https://amnakhan1323.github.io/nexusai/",
   },
 ];
 
