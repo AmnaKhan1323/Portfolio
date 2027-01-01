@@ -256,7 +256,7 @@ const projects: TProject[] = [
     ],
     image: syncboard,
     sourceCodeLink: "https://github.com/AmnaKhan1323/syncboard",
-    liveLink: "https://syncboard-ten-phi.vercel.app",
+    liveLink: "https://syncboard-app-1d88.onrender.com",
   },
   {
     name: "Sentinel — Infrastructure Monitor",
@@ -279,7 +279,7 @@ const projects: TProject[] = [
     ],
     image: sentinel,
     sourceCodeLink: "https://github.com/AmnaKhan1323/sentinel",
-    liveLink: "https://sentinel-nine-blue-75.vercel.app",
+    liveLink: "https://amnakhan1323.github.io/sentinel/",
   },
 ];
 
