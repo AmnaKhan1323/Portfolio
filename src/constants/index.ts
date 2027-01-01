@@ -233,7 +233,7 @@ const projects: TProject[] = [
     ],
     image: coderise,
     // Repo is private — no public Source link (it 404s for visitors).
-    liveLink: "https://codewithamna.vercel.app",
+    liveLink: "https://code-with-amna.onrender.com",
   },
   {
     name: "SyncBoard — Real-Time Kanban",

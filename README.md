@@ -191,7 +191,7 @@ This project is open source under the [MIT License](LICENSE).
 
 ## Live Projects
 
-- Code with Amna: https://codewithamna.vercel.app
+- Code with Amna: https://code-with-amna.onrender.com
 - SyncBoard: https://syncboard-app-1d88.onrender.com
 - Sentinel: https://amnakhan1323.github.io/sentinel/
 - NexusAI: https://amnakhan1323.github.io/nexusai/
